@@ -6,7 +6,7 @@ publie: true
 ---
 **Mentions légales**
 
-Dernière mise à jour : **25 novembre 2026**
+Dernière mise à jour : **6 décembre 2026**
 
 Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance en l'économie numérique (LCEN), il est précisé aux utilisateurs du site https://air-5.netlify.app/ l'identité des différents intervenants dans le cadre de sa réalisation et de son suivi.
 
@@ -14,7 +14,7 @@ Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la co
 
 Le présent site est édité par l'association Club Air-5, association régie par la loi du 1er juillet 1901 et le décret du 16 août 1901.
 
-Siège social : 206 Route de Saint Maurice, 45700 Chevillon-sur-Huillard, France.
+Siège social : 75 avenue Paul Doumer 93330 Neuilly sur Marne 
 
 Numéro RNA (Répertoire National des Associations) : W45200958
 
@@ -22,7 +22,7 @@ Adresse e-mail : air5@ymail.com
 
 **2. Directeur de la publication**
 
-Directeur de la publication : Michel PERRIER par intérim
+Directeur de la publication : Michel PERRIER (Président)
 
 **3. Hébergement du site**
 
