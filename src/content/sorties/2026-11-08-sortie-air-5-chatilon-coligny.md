@@ -1,5 +1,5 @@
 ---
-title: Sortie Air-5 Chatilon Coligny
+title: Sortie Air-5 Chatillon Coligny
 type: Sortie
 date: 2026-05-02T10:30:00.000+02:00
 lieu: Chatillon Coligny
