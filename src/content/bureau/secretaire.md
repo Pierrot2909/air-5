@@ -1,6 +1,6 @@
 ---
 nom: Pierre Tournier
-role: Secrétaire
-ordre: 4
+role: Secrétaire Général
+ordre: 3
 photo: /images/uploads/pierre.jpg
 ---
